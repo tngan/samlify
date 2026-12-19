@@ -43,3 +43,6 @@ workflows:
       - test:
           name: test-node-24
           node: '24.0'
+      - test:
+          name: test-node-26
+          node: '26.15'
